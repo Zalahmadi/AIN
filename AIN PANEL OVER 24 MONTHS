@@ -1,0 +1,34 @@
+Identify all adult patients admitted to the hospital within the last 24 months where **acute interstitial nephritis (AIN)** was an active diagnosis and a primary reason for the hospitalization.
+
+Include patients who meet the following criteria:
+- Age ≥18 years.
+- Inpatient hospital admission within the last 24 months.
+- Acute interstitial nephritis documented as an active diagnosis during that admission.
+- The hospitalization was for evaluation or treatment of AIN, acute kidney injury attributed to AIN, or suspected AIN subsequently confirmed during the admission.
+
+For each qualifying hospitalization, provide:
+- Patient identifier.
+- Age and sex.
+- Admission and discharge dates.
+- Primary admission diagnosis.
+- AIN diagnosis and associated ICD-10-CM code(s), if available.
+- Baseline serum creatinine before admission, if available.
+- Serum creatinine at admission.
+- Peak serum creatinine during hospitalization.
+- Serum creatinine at discharge.
+- Suspected cause of AIN, including medication-related, infection-related, autoimmune/systemic disease, or unknown.
+- Whether a kidney biopsy was performed.
+- Kidney biopsy result, including whether AIN was confirmed.
+- Whether corticosteroids were administered for AIN.
+- Whether kidney replacement therapy/dialysis was required during hospitalization.
+- Whether the patient remained dialysis-dependent at hospital discharge.
+- Hospital length of stay.
+- Discharge disposition.
+
+Exclude:
+- Patients with only a remote/history-of AIN diagnosis without active AIN during the hospitalization.
+- Encounters where AIN was documented only as an outpatient diagnosis.
+- Admissions in which AIN was incidental and unrelated to the reason for hospitalization.
+- Patients with acute kidney injury from another clearly documented cause without evidence of AIN.
+
+Return one row per qualifying hospitalization. If a patient had more than one qualifying AIN admission during the 24-month period, list each hospitalization separately.
